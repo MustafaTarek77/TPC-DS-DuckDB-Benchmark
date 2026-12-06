@@ -1,0 +1,16 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated databases and data
+/data/
+*.duckdb
+*.duckdb.wal
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+.DS_Store

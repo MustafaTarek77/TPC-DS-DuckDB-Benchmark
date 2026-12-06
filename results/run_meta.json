@@ -1,0 +1,9 @@
+{
+  "duckdb": "2.0.1",
+  "python": "3.12.3",
+  "threads": 8,
+  "memory_limit": "10.2 GiB",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "timeout_s": 600,
+  "warm_runs": 3
+}
